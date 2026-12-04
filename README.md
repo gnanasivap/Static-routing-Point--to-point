@@ -1,6 +1,5 @@
 I've created a professional GitHub README.md for your Cisco Packet Tracer project.
 🌐 𝐑𝐨𝐮𝐭𝐢𝐧𝐠 & 𝐏𝐨𝐢𝐧𝐭-𝐭𝐨-𝐏𝐨𝐢𝐧𝐭 𝐋𝐚𝐛
-📥 README.md
 📌 What's included?
 - ✅ Professional project overview
 - ✅ CCNA learning objectives
@@ -11,4 +10,3 @@ I've created a professional GitHub README.md for your Cisco Packet Tracer projec
 - ✅ Routing and connectivity testing
 - ✅ Repository structure
 - ✅ CCNA learning outcomes
-Note: The README includes example configurations. Your actual Packet Tracer topology and IP addresses haven't been verified.
